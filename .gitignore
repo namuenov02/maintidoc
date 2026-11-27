@@ -1,0 +1,13 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Données volumineuses et fichiers produits
+data/images/
+data/*.json
+*.pt
+*.safetensors

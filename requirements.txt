@@ -1,0 +1,26 @@
+# --- Lecture du PDF : texte, images, tableaux ---
+pymupdf
+
+# --- LlamaIndex : ingestion, découpage, index, connecteur PGVector ---
+llama-index-core
+llama-index-readers-file
+llama-index-embeddings-huggingface
+llama-index-vector-stores-postgres
+
+# --- Embeddings : BGE-M3 (texte) et CLIP (images) ---
+sentence-transformers
+
+# --- Base vectorielle PostgreSQL ---
+psycopg2-binary
+
+# --- LLM local ---
+ollama
+
+# --- Couche agentique ---
+langchain
+langchain-core
+langchain-ollama
+
+# --- Interface ---
+streamlit
+pillow
