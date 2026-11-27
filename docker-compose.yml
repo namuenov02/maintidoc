@@ -1,0 +1,15 @@
+services:
+  pgvector:
+    image: pgvector/pgvector:pg16
+    container_name: maintidoc-pgvector
+    environment:
+      POSTGRES_USER: maintidoc
+      POSTGRES_PASSWORD: maintidoc      # mot de passe de développement local uniquement
+      POSTGRES_DB: maintidoc
+    ports:
+      - "5432:5432"                     # port_machine:port_conteneur
+    volumes:
+      - pgdata:/var/lib/postgresql/data # les données survivent à l'arrêt du conteneur
+
+volumes:
+  pgdata:
